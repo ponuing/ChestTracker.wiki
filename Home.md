@@ -2,6 +2,7 @@
 ## Client-side storage system
 
 **Chest Tracker** is a client mod that allows you to easily track where your items are. Think of it as AE2, but without needing it on the server.
+
 ![alt](https://i.imgur.com/45pBNFJ.png)
 
 A showcase of the GUI that Chest Tracker provides. This shows all items saved in the current world, and can be filtered or searched through using [Searchables](https://modrinth.com/mod/searchables). Opened with GRAVE ```[ ` ]``` by default.
